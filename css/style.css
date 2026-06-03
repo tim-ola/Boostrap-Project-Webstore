@@ -1,0 +1,184 @@
+/* Smooth page scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body smooth scrolling animation */
+body {
+  background-color: #f8f9fa;
+}
+
+section {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* User avater effect */
+.navimage {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navimage:hover {
+  transform: scale(1.15);
+  border: 2px solid white;
+}
+
+/*  Logo text transition*/
+.icontext {
+  transition: color 0.3s ease;
+}
+
+.icontext:hover {
+  color: rgba(255,255,255,0.15);
+}
+
+.nav-link {
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+.nav-link:hover {
+  background-color: rgba(255,255,255,0.15);
+  color: #fff !important;
+}
+
+.navbar-brand {
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+}
+/* Icon text effects */
+.icontext{
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+.icontext:hover {
+  background-color: rgba(255,255,255,0.15);
+  color: #fff !important;
+}
+.navimage {
+  width: 40px;
+}
+#showcase .leftside {
+  min-height: 500px;
+}
+.article {
+  width: 200px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+/* Sidebar effect */
+#leftlist > div {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+#leftlist > div:hover {
+  background-color: rgb(130, 130, 158);
+  transform: translateX(8px);
+}
+
+/* Top seller section efect */
+.topseller {
+  width: 60px;
+  height: 60px;
+  border: 2px solid black;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.topseller:hover {
+  transform: scale(1.1);
+  border-color: #0d6efd;
+}
+
+.bluebox {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Latest Article Effect */
+#news .col-md-6,
+#news .col-lg-4 {
+  transition: all 0.3s ease;
+}
+
+#news .col-md-6:hover,
+#news .col-lg-4:hover {
+  transform: translateY(-5px);
+}
+
+/* Article link hover effect */
+#article a,
+#news a {
+  transition: color 0.3s ease;
+}
+
+#article a:hover,
+#news a:hover {
+  color: #0d6efd !important;
+}
+
+/* Card Shadow effects */
+.leftside,
+#article,
+#news,
+#sellers > div {
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+
+@media (max-width: 768px) {
+
+  .article {
+    max-width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .leftside {
+    min-height: auto !important;
+  }
+
+  .h5 {
+    font-size: 1rem;
+  }
+
+  .lead {
+    font-size: 1rem;
+  }
+
+  #article .d-flex {
+    gap: 10px;
+  }
+}
+
+/* Mobile navbar collapse */
+@media (max-width: 576px) {
+  .navbar-collapse {
+    background: #0d6efd;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  .navimage {
+    margin-top: 10px;
+  }
+}
